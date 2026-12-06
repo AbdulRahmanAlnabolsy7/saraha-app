@@ -1,0 +1,9 @@
+{
+  "name": "saraha-portfolio-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An anonymous feedback portfolio prototype",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node server.js", "test": "node --test" }
+}
